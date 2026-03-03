@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Maroun Performance Rehab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Maroun Performance Rehab</h1>
+  <p>Restore Motion. Build Strength.</p>
+</header>
+
+<section>
+  <h2>Private Performance Rehab</h2>
+  <ul>
+    <li>1:1 in-person sessions</li>
+    <li>Detailed movement assessment</li>
+    <li>Individualized strength programming</li>
+    <li>Ongoing progress tracking</li>
+    <li>Direct communication access</li>
+  </ul>
+</section>
+
+<section>
+  <h2>This is for you if:</h2>
+  <ul>
+    <li>You’re active with shoulder or hip pain</li>
+    <li>You’ve tried rest and generic physio</li>
+    <li>You want to keep training</li>
+    <li>You value individualized programming</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Maroun Yazbeck</h2>
+  <p><strong>Founder | Performance Rehab Specialist</strong></p>
+  <p>
+    My work begins with a movement assessment.  
+    I combine rehabilitation and strength training into one structured system.
+  </p>
+  <p><strong>Strong. Mobile. Pain-free.</strong></p>
+</section>
+
+<footer>
+  <p>📍 Runda, Nairobi</p>
+  <p>📩 marounrehab@gmail.com</p>
+  <p>📸 Instagram: @marounperformancerehab</p>
+</footer>
+
+</body>
+</html>
+
+
